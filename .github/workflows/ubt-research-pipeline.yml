@@ -24,13 +24,10 @@ permissions:
   contents: read
   issues: write
 
-env:
-  ALLOWED_TRIGGER_ACTOR: davidjaros
-
 jobs:
   run-pipeline:
     if: >-
-      github.actor == env.ALLOWED_TRIGGER_ACTOR &&
+      github.actor == 'davidjaros' &&
       (
         github.event_name == 'workflow_dispatch' ||
         github.event.label.name == 'research-task'
