@@ -92,7 +92,8 @@ def jax_check(p):
         return out
     def lhs(x):
         return evaluate(p["lhs"], x)
-    with jax.experimental.enable_x64(), jax.default_device(jax.devices("cpu")[0]):
+    enable_x64 = getattr(jax, "enable_x64", None) or jax.experimental.enable_x64
+    with enable_x64(), jax.default_device(jax.devices("cpu")[0]):
         fn = lhs
         for name in p["differentiate"]:
             i = p["variables"].index(name)
