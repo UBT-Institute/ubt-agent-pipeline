@@ -1,0 +1,2 @@
+-r requirements-symbolic.txt
+jax[cpu]>=0.4.38,<1

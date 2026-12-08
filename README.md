@@ -75,3 +75,7 @@ Artifacts are written into `ubt-agent-pipeline/runs/`.
 1. Point the pipeline at the main theory repository once the workflow shape is stable.
 2. Add a second workflow for bibliography and literature checking.
 3. Introduce lightweight semantic indexing only if `git grep` stops being sufficient.
+
+## Local neurosymbolic verification
+
+See [NEUROSYMBOLIC.md](NEUROSYMBOLIC.md) for the shared offline engine, bounded proposal/verification loop, optional Z3 and JAX adapters, and cross-repository use. No provider is contacted by default.
