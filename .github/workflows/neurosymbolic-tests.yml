@@ -1,0 +1,27 @@
+name: Neurosymbolic offline tests
+on:
+  pull_request:
+    paths:
+      - 'neurosymbolic.py'
+      - 'test_neurosymbolic.py'
+      - 'requirements-symbolic*.txt'
+      - 'examples/**'
+      - '.github/workflows/neurosymbolic-tests.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        requirements: [requirements-symbolic.txt, requirements-symbolic-smt.txt, requirements-symbolic-jax.txt]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r "${{ matrix.requirements }}"
+      - run: python -m unittest -v test_neurosymbolic
+      - run: python neurosymbolic.py --proposal examples/polynomial_derivative.json --output runs/example.json
