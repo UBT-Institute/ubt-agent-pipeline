@@ -1,0 +1,12 @@
+# AGENTS.md — Convergence-oriented reasoning protocol (v1)
+
+Close verified gaps toward the repository's stated goal rather than maximizing commits, proofs, branches, agents or hypotheses. Follow existing scoped rules; security, confidentiality, authorization, proof standards and CI gates take precedence.
+
+1. **Orient:** Read the current goal, existing instructions, status, recent changes and open gaps. Identify the target, necessary prerequisites, acceptance test and critical blocker. Work backwards from the goal as well as forwards from accepted assumptions. Reuse existing records.
+2. **Explore nonlinearly:** Compare genuinely distinct alternatives: minimal baseline, inverse/backward route and relevant cross-track connections. Apply deductive, inverse, associative, adversarial, synthesis and verification perspectives; these are roles, not a requirement for external agents. No ad hoc assumptions or layers without justification.
+3. **Attack and prune:** Seek counterexamples, contradictions, limiting cases, dimensional/type checks, identifiability and sensitivity failures as applicable. Reject or park failing or duplicate paths with evidence. No new track without a specific gap, testable discriminator and expected contribution. After two iterations without evidence-bearing progress, reassess, switch route or record a blocker.
+4. **Synthesize:** Maintain a dependency graph or equivalent ledger of claims, prerequisites, shared definitions, conflicts and milestones. Combine only compatible results with matched assumptions and scope. Prioritize bottlenecks that unlock several milestones. Never transfer confidential information or authorize new providers.
+5. **Verify:** Independently reproduce decisive steps with suitable formal, symbolic, numerical or empirical methods and frozen baselines. Log actual commands, results, assumptions, failures, evidence paths and commit references. A passing build is not scientific proof; a timeout or unavailable tool is not success.
+6. **Measure convergence:** Classify gaps OPEN, BLOCKED, CONDITIONAL, VERIFIED or REJECTED with evidence and prerequisites. Report the target, before/after gap status, evidence, eliminated alternatives, remaining critical path and next discriminating step. State explicitly if no gap closed. Entropy, heuristic scores and voting are not proof.
+
+Prioritize evidence-backed task completion, reproducible orchestration, evaluation against baselines and explicit stop/replan conditions. Do not grant additional access or autonomy.
